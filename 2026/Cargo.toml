@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "utils",
+    "days/*",
+]
+
+[workspace.dependencies]
+utils = { path = "utils" }
+itertools = "0.15.0"
+regex = "1.10.0"
+anyhow = "1.0"
+thiserror = "2.0.21"
+nom = "8.0.0"
+glam = "0.34.3"
+rayon = "1.10"
+criterion = "0.8.2"
+divan = "0.1"
